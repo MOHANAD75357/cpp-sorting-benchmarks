@@ -43,7 +43,7 @@ g++ -std=c++17 -O2 tests.cpp -o tests
 - Each sort now runs several times, after a warm-up, and the median is reported.
 - The tree works with any type that supports `<`, and tests were added.
 
-I wrote the original code for coursework at Bishop's University. I made this revision with help from an AI assistant.
+I wrote the original code for coursework at Bishop's University.
 
 ## Known limitations
 
